@@ -9,12 +9,15 @@ export default function Hero() {
         Full Stack Developer • Web Developer • Odoo Learner
       </p>
 
-      <a
-        href="Resume\THUMMA_SRINIVASA_REDDY.pdf"
-        className="mt-8 px-6 py-3 bg-blue-600 rounded-lg font-semibold hover:bg-blue-700 transition"
-      >
-        Download Resume
-      </a>
+      {
+        <a href="/Srinivasa_Reddy_Resume.pdf" download>
+          <button className="mt-8 px-6 py-3 bg-blue-600 rounded-lg font-semibold hover:bg-blue-700 transition">Download Resume</button>
+          </a>
+}
     </section>
   )
 }
+/* <a
+        href="Resume\THUMMA_SRINIVASA_REDDY.pdf"
+        className="mt-8 px-6 py-3 bg-blue-600 rounded-lg font-semibold hover:bg-blue-700 transition"
+      > */
