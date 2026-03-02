@@ -8,9 +8,8 @@ export default function Hero() {
       <p className="mt-4 text-slate-400 text-lg">
         Full Stack Developer • Web Developer • Odoo Learner
       </p>
-
       {
-        <a href="/Srinivasa_Reddy_Resume.pdf" download>
+        <a href="/THUMMA_SRINIVASA_REDDY_RESUME.pdf" download>
           <button className="mt-8 px-6 py-3 bg-blue-600 rounded-lg font-semibold hover:bg-blue-700 transition">Download Resume</button>
           </a>
 }
